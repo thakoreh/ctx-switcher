@@ -1,0 +1,24 @@
+# Dependencies
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Config (may contain secrets)
+.ctx-config.yaml
+
+# Test
+.pytest_cache/
